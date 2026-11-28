@@ -10,7 +10,7 @@ Full-stack developer in Sibiu, Romania, and founder of [Nova Visio Tech](https:/
 - **[Mai e loc?](https://novavisiotech.ro/en/portfolio/mai-e-loc/)**: a five-a-side football app. pnpm + Turborepo monorepo, Expo for iOS and Android, Next.js for the web, Supabase with 36 migrations and row-level security.
 - **[Azi Pot](https://novavisiotech.ro/en/portfolio/azi-pot/)**: an offline-first tablet app for children's therapy centres. The data is sensitive, so access rules live in the database and are covered by 32 pgTAP test files, plus 51 Jest test files for the app logic.
 
-The two apps hold real data, so their repos are private. I'm happy to walk through the code in an interview.
+The two apps stay private until launch. I'm happy to walk through their code in an interview.
 
 #### Tools
 
